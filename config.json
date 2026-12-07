@@ -1,0 +1,43 @@
+{
+  "_說明": "火力 = 經驗值。每則訊息隨機獲得 xpMin～xpMax 火力，同一人 cooldownSeconds 秒內只算一次（防洗頻刷等）。",
+  "xpMin": 15,
+  "xpMax": 25,
+  "cooldownSeconds": 60,
+  "pingOnLevelUp": true,
+  "color": 16738816,
+
+  "_stages說明": "等級達到 minLevel 時火焰變成對應階段，進入新階段時會用 stageUpLines 的台詞。",
+  "stages": [
+    { "minLevel": 0, "name": "火種", "emoji": "🪵" },
+    { "minLevel": 5, "name": "小火苗", "emoji": "🕯️" },
+    { "minLevel": 10, "name": "營火", "emoji": "🔥" },
+    { "minLevel": 20, "name": "烈焰", "emoji": "❤️‍🔥" },
+    { "minLevel": 35, "name": "業火", "emoji": "🌋" },
+    { "minLevel": 50, "name": "魔女之火", "emoji": "🟣" }
+  ],
+
+  "levelUpLines": [
+    "嘖，{user} 升到 Lv.{level} 了。……別誤會，我只是剛好看到而已。",
+    "哈？{user} 才 Lv.{level}？火是點起來了啦，別讓它熄了，笨蛋。",
+    "{user}，Lv.{level}。吵死了，聊這麼多……算了，火燒得還不錯。",
+    "喂，{user}。Lv.{level} 了。……幹嘛？我又沒在誇你。",
+    "{user} 的火燒到 Lv.{level} 了。燒得比我還旺……嘖，看了就煩。",
+    "升級了啦，{user}，Lv.{level}。少在那邊得意，燒大一點再來跟我說。"
+  ],
+  "stageUpLines": [
+    "……{user} 的火變成「{stage}」了。哼，總算有點樣子。",
+    "{user}，你的火變成「{stage}」了。小心點，別把自己也燒了——跟我一樣。",
+    "「{stage}」……{user} 你的火什麼時候燒這麼大了。……我才沒有在意。"
+  ],
+  "rankLines": [
+    "看完就滾，別擋路。",
+    "……就這樣？再多燒一點啦。",
+    "火力這種東西，不燒就會熄。懂？",
+    "哼，比我想的還旺一點。只有一點。"
+  ],
+  "leaderboardLines": [
+    "燒得最旺的幾個傢伙。……吵死了。",
+    "排在上面的，給我繼續燒。排在下面的，不准熄。",
+    "哼，你們的火……還算能看吧。"
+  ]
+}
